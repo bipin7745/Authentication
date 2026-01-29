@@ -1,0 +1,122 @@
+/* Navbar container */
+.modern-navbar {
+  width: 100%;
+  background: #007bff;
+  padding: 10px 20px;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Flex container */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Logo */
+.nav-logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.nav-logo:hover {
+  color: #ffeb3b;
+}
+
+/* Menu toggle (mobile) */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: #fff;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+/* Individual nav links */
+.nav-links li a {
+  color: #fff;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background: #0056b3;
+  color: #ffeb3b;
+}
+
+/* Profile section */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.1);
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+.profile-section span {
+  font-weight: 500;
+}
+
+.profile-section button {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #ff4d4f;
+  color: #fff;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.profile-section button:hover {
+  background: #d9363e;
+}
+
+/* Profile icon */
+.profile-icon {
+  font-size: 24px;
+  color: #fff;
+}
+
+/* Responsive: Mobile */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: -100%;
+    flex-direction: column;
+    background: #007bff;
+    width: 200px;
+    padding: 15px;
+    border-radius: 0 0 12px 12px;
+    gap: 15px;
+  }
+
+  .nav-links.open {
+    right: 0;
+  }
+}

@@ -1,0 +1,89 @@
+/* Page Container */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Card */
+.profile-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Avatar */
+.profile-avatar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+  color: #667eea;
+}
+
+/* Title */
+.profile-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+  font-weight: bold;
+  color: #667eea;
+}
+
+/* Input Group */
+.profile-input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.profile-input-group input {
+  width: 100%;
+  padding: 12px 12px 12px 42px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  background: #f8f9fa;
+  color: #555;
+}
+
+/* Input Icon */
+.profile-input-icon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: #667eea;
+}
+
+/* Button */
+.profile-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Logout Button */
+.profile-logout {
+  margin-top: 10px;
+  background: #dc3545;
+  color: #fff;
+}
+
+.profile-logout:hover {
+  background: #b02a37;
+}
